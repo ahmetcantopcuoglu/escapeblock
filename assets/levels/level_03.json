@@ -1,0 +1,17 @@
+{
+  "nextLevel": null,
+  "rows": 8,
+  "cols": 8,
+  "portals": [
+    { "color": "purple", "edge": "top", "c": 4, "size": 2 },
+    { "color": "orange", "edge": "right", "r": 4, "size": 3 },
+    { "color": "cyan", "edge": "bottom", "c": 0, "size": 4 }
+  ],
+  "blocks": [
+    { "id": 1, "type": "purple", "r": 4, "c": 2 },
+    { "id": 2, "type": "orange", "r": 0, "c": 0 },
+    { "id": 3, "type": "cyan", "r": 0, "c": 4 },
+    { "id": 4, "type": "graySq", "r": 2, "c": 3 },
+    { "id": 5, "type": "graySq", "r": 5, "c": 4 }
+  ]
+}

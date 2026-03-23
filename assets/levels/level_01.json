@@ -1,0 +1,13 @@
+{
+  "nextLevel": "level_02.json",
+  "rows": 8,
+  "cols": 8,
+  "portals": [
+    { "color": "yellow", "edge": "top", "c": 2, "size": 2 },
+    { "color": "blue", "edge": "right", "r": 4, "size": 3 }
+  ],
+  "blocks": [
+    { "id": 1, "type": "yellow", "r": 3, "c": 2 },
+    { "id": 2, "type": "blue", "r": 4, "c": 4 }
+  ]
+}
