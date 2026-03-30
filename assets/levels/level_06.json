@@ -1,0 +1,16 @@
+{
+  "nextLevel": "level_07.json",
+  "rows": 8,
+  "cols": 8,
+  "portals": [
+    { "color": "cyan", "edge": "right", "r": 1, "size": 4 },
+    { "color": "orange", "edge": "left", "r": 5, "size": 2 }
+  ],
+  "blocks": [
+    { "id": 1, "type": "cyan", "r": 6, "c": 1 },
+    { "id": 2, "type": "orange", "r": 0, "c": 5 },
+    { "id": 3, "type": "graySq", "r": 2, "c": 1 },
+    { "id": 4, "type": "graySq", "r": 4, "c": 4 },
+    { "id": 5, "type": "graySq", "r": 3, "c": 6 }
+  ]
+}

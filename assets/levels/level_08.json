@@ -1,0 +1,31 @@
+{
+  "nextLevel": "level_09.json",
+  "rows": 8,
+  "cols": 8,
+  "portals": [
+    { "color": "blue", "edge": "bottom", "c": 1, "size": 2 },
+    { "color": "yellow", "edge": "right", "r": 1, "size": 2 },
+    { "color": "green", "edge": "top", "c": 5, "size": 2 },
+    { "color": "red", "edge": "left", "r": 5, "size": 2 }
+  ],
+  "blocks": [
+    { "id": 1, "type": "blue", "r": 0, "c": 0 },
+    { "id": 2, "type": "yellow", "r": 0, "c": 6 },
+    { "id": 3, "type": "green", "r": 6, "c": 6 },
+    { "id": 4, "type": "red", "r": 6, "c": 0 },
+    { 
+      "id": 5, 
+      "type": "graySq", 
+      "r": 3, 
+      "c": 2, 
+      "smartPatrol": { "dR": 0, "dC": 1 } 
+    },
+    { 
+      "id": 6, 
+      "type": "graySq", 
+      "r": 4, 
+      "c": 4, 
+      "smartPatrol": { "dR": -1, "dC": 0 } 
+    }
+  ]
+}

@@ -11,7 +11,7 @@ class LevelSelectScreen extends StatefulWidget {
 }
 
 class _LevelSelectScreenState extends State<LevelSelectScreen> {
-  final int totalLevels = 14; // Toplam bölüm sayısı
+  final int totalLevels = 15; // Toplam bölüm sayısı
   int lastPassedLevel = 0;
 
   @override

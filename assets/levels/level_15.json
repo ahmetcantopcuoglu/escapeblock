@@ -1,0 +1,57 @@
+{
+  "nextLevel": "menu.html",
+  "rows": 8,
+  "cols": 17,
+  "splitBoard": true,
+  "gapCol": 8,
+  "portals": [
+    { "color": "blue", "edge": "bottom", "c": 1, "size": 3 },
+    { "color": "red", "edge": "top", "c": 13, "size": 3 }
+  ],
+  "teleportGates": [
+    { "r": 2, "c": 7, "dir": "right", "size": 3, "targetR": 2, "targetC": 9 },
+    { "r": 4, "c": 9, "dir": "left", "size": 3, "targetR": 4, "targetC": 5 }
+  ],
+  "paintPools": [
+    { "color": "red", "r": 5, "c": 2, "size": "single" },
+    { "color": "blue", "r": 1, "c": 12, "size": "single" }
+  ],
+  "blocks": [
+    { 
+      "id": 1, 
+      "type": "voidL", 
+      "r": 1, 
+      "c": 1, 
+      "cells": [[0,0], [1,0], [2,0], [2,1]] 
+    },
+    { 
+      "id": 2, 
+      "type": "voidSq", 
+      "r": 5, 
+      "c": 13, 
+      "cells": [[0,0], [0,1], [1,0], [1,1]] 
+    },
+    { 
+      "id": 3, 
+      "type": "grayLineV3", 
+      "r": 0, 
+      "c": 5, 
+      "cells": [[0,0], [1,0], [2,0]] 
+    },
+    { 
+      "id": 4, 
+      "type": "grayL", 
+      "r": 5, 
+      "c": 5, 
+      "cells": [[0,0], [1,0], [1,1]] 
+    },
+    { 
+      "id": 5, 
+      "type": "graySq", 
+      "r": 6, 
+      "c": 10, 
+      "cells": [[0,0], [0,1], [1,0], [1,1]],
+      "smartPatrol": { "dR": 0, "dC": 1 } 
+    }
+  ]
+}

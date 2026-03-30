@@ -1,0 +1,47 @@
+{
+  "nextLevel": "level_12.json",
+  "rows": 8,
+  "cols": 17,
+  "splitBoard": true,
+  "gapCol": 8,
+  "portals": [
+    { "color": "blue", "edge": "top", "c": 1, "size": 2 },
+    { "color": "yellow", "edge": "bottom", "c": 13, "size": 2 }
+  ],
+  "teleportGates": [
+    { 
+      "r": 3, 
+      "c": 7, 
+      "dir": "right", 
+      "size": 2, 
+      "targetR": 3, 
+      "targetC": 9 
+    },
+    { 
+      "r": 3, 
+      "c": 9, 
+      "dir": "left", 
+      "size": 2, 
+      "targetR": 3, 
+      "targetC": 6 
+    }
+  ],
+  "blocks": [
+    { "id": 1, "type": "yellow", "r": 5, "c": 2 },
+    { "id": 2, "type": "blue", "r": 2, "c": 12 },
+    { 
+      "id": 3, 
+      "type": "grayL", 
+      "r": 0, 
+      "c": 4, 
+      "smartPatrol": { "dR": 1, "dC": 0 } 
+    },
+    { 
+      "id": 4, 
+      "type": "grayLineH3", 
+      "r": 6, 
+      "c": 10, 
+      "smartPatrol": { "dR": 0, "dC": -1 } 
+    }
+  ]
+}

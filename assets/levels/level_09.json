@@ -1,0 +1,23 @@
+{
+  "nextLevel": "level_10.json",
+  "rows": 8,
+  "cols": 8,
+  "portals": [
+    { "color": "yellow", "edge": "top", "c": 0, "size": 2 },
+    { "color": "blue", "edge": "bottom", "c": 0, "size": 3 },
+    { "color": "red", "edge": "top", "c": 5, "size": 3 },
+    { "color": "green", "edge": "bottom", "c": 5, "size": 3 },
+    { "color": "cyan", "edge": "left", "r": 5, "size": 2 },
+    { "color": "purple", "edge": "right", "r": 1, "size": 2 },
+    { "color": "orange", "edge": "right", "r": 4, "size": 3 }
+  ],
+  "blocks": [
+    { "id": 1, "type": "yellow", "r": 3, "c": 3 },
+    { "id": 2, "type": "blue", "r": 1, "c": 2 },
+    { "id": 3, "type": "red", "r": 5, "c": 2 },
+    { "id": 4, "type": "green", "r": 3, "c": 5 },
+    { "id": 5, "type": "cyan", "r": 0, "c": 3 },
+    { "id": 6, "type": "purple", "r": 2, "c": 0 },
+    { "id": 7, "type": "orange", "r": 5, "c": 5 }
+  ]
+}

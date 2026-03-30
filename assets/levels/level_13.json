@@ -1,0 +1,85 @@
+{
+  "nextLevel": "level_14.json",
+  "rows": 8,
+  "cols": 17,
+  "splitBoard": true,
+  "gapCol": 8,
+  "portals": [
+    { "color": "red", "edge": "top", "c": 0, "size": 3 },
+    { "color": "green", "edge": "bottom", "c": 5, "size": 2 },
+    { "color": "yellow", "edge": "left", "r": 0, "size": 3 },
+    { "color": "orange", "edge": "bottom", "c": 1, "size": 3 },
+    { "color": "blue", "edge": "top", "c": 14, "size": 3 },
+    { "color": "purple", "edge": "right", "r": 4, "size": 4 },
+    { "color": "cyan", "edge": "bottom", "c": 10, "size": 4 }
+  ],
+  "teleportGates": [
+    { 
+      "r": 2, 
+      "c": 7, 
+      "dir": "right", 
+      "size": 3, 
+      "targetR": 2, 
+      "targetC": 9 
+    },
+    { 
+      "r": 2, 
+      "c": 9, 
+      "dir": "left", 
+      "size": 3, 
+      "targetR": 2, 
+      "targetC": 5 
+    }
+  ],
+  "blocks": [
+    { 
+      "id": 1, 
+      "type": "blue", 
+      "r": 5, 
+      "c": 2, 
+      "cells": [[0,0], [0,1], [1,0], [1,1]] 
+    },
+    { 
+      "id": 2, 
+      "type": "purple", 
+      "r": 0, 
+      "c": 4, 
+      "cells": [[0,0], [1,0], [2,0], [3,0]] 
+    },
+    { 
+      "id": 3, 
+      "type": "cyan", 
+      "r": 4, 
+      "c": 0, 
+      "cells": [[0,0], [0,1], [0,2], [0,3]] 
+    },
+    { 
+      "id": 4, 
+      "type": "red", 
+      "r": 5, 
+      "c": 14, 
+      "cells": [[0,0], [0,1], [1,0]] 
+    },
+    { 
+      "id": 5, 
+      "type": "green", 
+      "r": 0, 
+      "c": 10, 
+      "cells": [[0,0], [0,1]] 
+    },
+    { 
+      "id": 6, 
+      "type": "yellow", 
+      "r": 5, 
+      "c": 9, 
+      "cells": [[0,0], [1,0], [2,0]] 
+    },
+    { 
+      "id": 7, 
+      "type": "orange", 
+      "r": 1, 
+      "c": 14, 
+      "cells": [[0,0], [0,1], [0,2]] 
+    }
+  ]
+}
